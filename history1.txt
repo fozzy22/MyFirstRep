@@ -1,0 +1,230 @@
+    1  ip a
+    2  exit
+    3  ping 192.168.32.253
+    4  ping 192.168.32.254
+    5  sudo init 6
+    6  sudo nano /etc/netplan/00-installer-config.yaml
+    7  sudo nano "/etc/netplan/50-cloud-init.yaml"
+    8  sudo netplan apply
+    9  sudo apt install mc
+   10  w
+   11  exit
+   12  w
+   13  учше
+   14  exit
+   15  history
+   16  cat /etc/os-release
+   17  ip a
+   18  ip a
+   19  sudo nano "/etc/netplan/50-cloud-init.yaml"
+   20  sudo netplan apply
+   21  ip a
+   22  sudo init 0
+   23  exit
+   24  cd
+   25  ls
+   26  ip a
+   27  mkdir
+   28  sudo useradd user1
+   29  sudo useradd user2
+   30  sudo useradd user3
+   31  sudo passwd user1
+   32  sudo passwd user2
+   33  sudo passwd user3
+   34  su -user1
+   35  sudo -i -u user1
+   36  sudo -su user1
+   37  sudo groupadd sg1
+   38  sudo groupadd sg2
+   39  getent group sg1
+   40  getent group sg2
+   41  getent group sg3
+   42  sudo usermod -aG sg1 user1
+   43  sudo usermod -aG sg1 user2
+   44  groups user1
+   45  groups user2
+   46  sudo usermod -aG sg2 user3
+   47  groups user3
+   48  history
+   49  sudo adduser user1
+   50  grep user1 /etc/passwd
+   51  grep user2 /etc/passwd
+   52  grep user3 /etc/passwd
+   53  groups user1
+   54  groups user3
+   55  groups user2
+   56  sudo usermod -g sg2 user2
+   57  groups user2
+   58  sudo gpasswd -d user2 sg1
+   59  groups user2
+   60  sudo gpasswd -d user1 user1
+   61  sudo -su user1
+   62  sudo passwd user1
+   63  sudo passwd user2
+   64  sudo passwd user3
+   65  cd /tmp
+   66  mkdir folder1 folder2 folder3 folder4
+   67  ls
+   68  echo "My first file" > /folder1/hello.txt
+   69  touch /tmp/folder1/testfile.txt
+   70  ls
+   71  touch /tmp/folder2/testfile.txt
+   72  touch /tmp/folder3/testfile.txt
+   73  cd folder2
+   74  ls
+   75  cd
+   76  cd /tmp
+   77  mv /tmp/folder2/testfile.txt /tmp/folder2/testfile1.txt
+   78  cd folder2
+   79  ls
+   80  cd /tmp
+   81  mv /tmp/folder2/testfile1.txt /tmp/folder2/byby.txt
+   82  cd folder2
+   83  ls
+   84  cp /tmp/folder2/byby.txt /tmp/folder1
+   85  cd /tmp/folder1
+   86  ls
+   87  cp /tmp/folder2/byby.txt tmp/folder3/past.txt
+   88  cd /tmp
+   89  ls
+   90  cd folder3
+   91  ls
+   92  cp /tmp/folder2/byby.txt tmp/folder3/past.txt
+   93  cp /tmp/folder2/byby.txt tmp/folder3/byby1.txt
+   94  cp /tmp/folder2/byby.txt /tmp/folder3/past.txt
+   95  ls
+   96  cd /tmp/folder1
+   97  ls
+   98  touch nano.txt
+   99  ls
+  100  which nano
+  101  св
+  102  cd
+  103  which nano
+  104  nano /tmp/folder1/nano.txt
+  105  cat /tmp/folder1/nano.txt
+  106  nano /tmp/folder1/nano.txt
+  107  cat /tmp/folder1/nano.txt
+  108  while IFS= read -r line; do     echo "$line"; done < /tmp/folder1/nano.txt
+  109  mv /tmp/folder1/nano.txt /tmp/folder2/
+  110  cd /tmp/folder1
+  111  ls
+  112  cd /tmp/folder2
+  113  ls
+  114  history
+  115  rm /tmp/folder3/past.txt 
+  116  cd /tmp/folder3
+  117  ls
+  118  rm -r  /tmp/folder3
+  119  cd
+  120  ls
+  121  cd /tmp
+  122  ls
+  123  sudo chown user1 /tmp/folder1
+  124  ls -ld /tmp/folder1
+  125  sudo chown user2:sg2 /tmp/folder2
+  126  ls -ld /tmp/folder2
+  127  sudo chown user3:sg1 /tmp/folder3
+  128  mkdir /tmp/folder3
+  129  ls
+  130  sudo chown user3:sg1 /tmp/folder3
+  131  ls -ld /tmp/folder3
+  132  sudo chown user3:sg1 /tmp/folder4
+  133  ls -ld /tmp/folder3
+  134  ls -ld /tmp/folder4
+  135  sudo chown user2 /tmp/folder3
+  136  ls -ld /tmp/folder3
+  137  chmod u+rw /tmp/folder1    
+  138  chmod u+rw /tmp/folder1 
+  139  chmod u+rw /folder1 
+  140  chmod u+r /folder1 
+  141  chmod g+r /folder1 
+  142  chmod g+r tmp/folder1 
+  143  ls
+  144  cd folder1
+  145  chmod g+r tmp/folder1 
+  146  ls -ld /tmp/folder1
+  147  sudo -su user1
+  148  chmod g+r 
+  149  chmod --help
+  150  chmod -c g+r tmp/folder1 
+  151  chmod u+rwx /tmp/myfolder
+  152  св
+  153  cd
+  154  chmod u+rwx /tmp/folder1
+  155  cd /tmp/folder1
+  156  chmod u+rwx /tmp/folder1
+  157  sudo chmod u+rw- /tmp/folder1
+  158  ls -ld /tmp/folder1
+  159  chmod g+r /tmp/myfolder
+  160  sudo chmod g+r /tmp/myfolder
+  161  sudo chmod g+r /tmp/folder2
+  162  sudo chmod g+r /tmp/folder1
+  163  sudo chmod o+r /tmp/folder1
+  164  ls -ld /tmp/folder1
+  165  sudo chmod o-wx /tmp/folder1
+  166  ls -ld /tmp/folder1
+  167  sudo chmod g-wx /tmp/folder1
+  168  sudo chmod u-x /tmp/folder1
+  169  ls -ld /tmp/folder1
+  170  ls -ld /tmp/folder4
+  171  sudo chmod g-wx /tmp/folder4
+  172  sudo chmod o-wx /tmp/folder4
+  173  sudo chmod u-w /tmp/folder4
+  174  ls -ld /tmp/folder4
+  175  ls -ld /tmp/folder1
+  176  sudo chmod u-x+w /tmp/folder4
+  177  ls -ld /tmp/folder1
+  178  ls -ld /tmp/folder4
+  179  ls -ld /tmp/folder2
+  180  sudo chmod u-x /tmp/folder2
+  181  sudo chmod o-rwx /tmp/folder2
+  182  sudo chmod g-wx /tmp/folder2
+  183  ls -ld /tmp/folder2
+  184  sudo chmod u+w /tmp/folder2
+  185  ls -ld /tmp/folder2
+  186  sudo chmod u+x /tmp/folder2
+  187  ls -ld /tmp/folder2
+  188  ls -ld /tmp/folder4
+  189  sudo chmod u+w /tmp/folder4
+  190  ls -ld /tmp/folder4
+  191  ip a
+  192  ip neigh show
+  193  cat /etc/resolv.conf
+  194  ss -tuln
+  195  ping 8.8.8.8
+  196  cat /proc/cpuinfo
+  197  free -h
+  198  cat /proc/meminfo
+  199  df -h
+  200  systemctl list-units
+  201  systemctl show ssh.service --property=ssh.socket
+  202  systemctl show ssh.service --property=Вуыскшзешщт
+  203  systemctl show ssh.service --property=Description
+  204  ssh-keygen -t rsa -b 4096 -C "123"
+  205  cd /home/ubuntu
+  206  cd /home/ubuntu/.ssh
+  207  ls
+  208  mkdir sapmle.tчt
+  209  ls
+  210  mkdir sapmle.txt
+  211  ls
+  212  rm sapmle.tчt
+  213  rm -r sapmle.tчt
+  214  ls
+  215  ssh-keygen -t rsa -b 4096 -C "123"
+  216  cat sample.txt
+  217  history > history.txt
+  218  ды
+  219  ls
+  220  cd
+  221  ls
+  222  cd
+  223  history > history.txt
+  224  ls
+  225  sudo reboot
+  226  history > history.txt
+  227  ls
+  228  history
+  229  cd /home/ubuntu/.ssh
+  230  history > history1.txt
